@@ -3,6 +3,7 @@ import 'package:game_level/home.dart';
 
 void main() {
   runApp(const MyApp());
+  ///NImadur o'zgardi
 }
 
 class MyApp extends StatelessWidget {
